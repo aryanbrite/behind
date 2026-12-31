@@ -33,7 +33,7 @@ In the future, I might be willing to make more MCP servers to make my daily work
 
 
 ## Screenshot
-![screenshot](assets/mcp-tools.svg)
+![screenshot](assets/mcp.svg)
 
 ## Tech Stack
 - Python

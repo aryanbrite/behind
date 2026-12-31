@@ -3,7 +3,7 @@
 
 <h1 align="center">Hackatime MCP server</h1>
 
-<p align="center">let your AI and your friend's agents know about your coding time
+<p align="center">let your AI and your friend's agents know about your coding time. Working on a YSWS with a friend ? use this !
 </p>
 
 ---
@@ -28,15 +28,17 @@
 > - I learned how to use MCP inspector tools while developing a MCP server.
 > - I as we are moving to agentic side of AI now. I future we might not need MCP server of a lot of things as these agents can use web really easily. But, this project is not useless. No agent can go inside your slack to get slack IDs so agents will still need it.
 
+## Future
+In the future, I might be willing to make more MCP servers to make my daily workflows easier using agents :D
+
 
 ## Screenshot
-![screenshot](assets/ss.png) [WIP]
+![screenshot](assets/mcp-tools.svg)
 
 ## Tech Stack
 - Python
 - MCPServer
 - Hosted on Hack Club nest
-
 
 ## Running Locally
 

@@ -14,7 +14,7 @@ def today(slackid):
     todaydate = date.today()
     onedate = todaydate + timedelta(days=1)
     '''returns today's total tracked time'''
-    r = get(f"https://hackatime.hackclub.com/api/v1/{slackid}/17924/stats", params={"start_date": todaydate, "end_date": onedate})
+    r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats", params={"start_date": todaydate, "end_date": onedate})
     data=r.json()
     t=data["data"]["total_seconds"]
     return str(t)
@@ -25,7 +25,7 @@ def totaltimefromdate(fromdate,slackid):
     todaydate = date.today()
     onedate = todaydate + timedelta(days=1)
     '''tells total time from a perticular date. here the from date is inclusive'''
-    r = get(f"https://hackatime.hackclub.com/api/v1/{slackid}/17924/stats", params={"start_date": fromdate, "end_date": onedate})
+    r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats", params={"start_date": fromdate, "end_date": onedate})
     data=r.json()
     t=data["data"]["total_seconds"]
     minutes=t/60
@@ -33,7 +33,7 @@ def totaltimefromdate(fromdate,slackid):
 @mcp.tool()
 def aretheybanned(slackid):
     '''tells if that user is banned'''
-    r = get(f"https://hackatime.hackclub.com/api/v1/{slackid}/17924/stats")
+    r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats")
     data=r.json()
     t=data["trust_factor"]["trust_level"]
     a=""

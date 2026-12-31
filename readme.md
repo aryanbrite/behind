@@ -54,6 +54,10 @@ In the future, I might be willing to make more MCP servers to make my daily work
 - read ["How the Model Context Protocol works by Thomas Gauvin"](https://thomasgauvin.com/writing/learning-how-mcp-works-by-reading-logs-and-building-mcp-interceptor/)
 - dont know how to connect a MCP server ? [read docs by mcp.tc](https://mcp.tc/docs/connect)
 
+## Screenshot
+
+<img src="assets/ss.png" alt="Hackatime MCP server demo" width="420">
+
 
 
 ## Tech Stack

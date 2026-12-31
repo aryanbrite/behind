@@ -45,6 +45,46 @@ def aretheybanned(slackid):
         a="banned"
     return str(a)
 
+@mcp.tool()
+def languagealltime(slackid):
+    '''tells your total language stats'''
+    r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats")
+    data=r.json
+    t=data["data"]["languages"]
+    return t
+
+@mcp.tool()
+def streak(slackid):
+    '''tells the streak of user'''
+    r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats")
+    data=r.json
+    t=data["streak"]
+    return t
+
+@mcp.tool()
+def languagecustom(slackid, fromdate, onedate):
+    '''tells your total language stats on custom data. the end date is exclusive and start date is inclusive'''
+    r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats", params={"start_date": fromdate, "end_date": onedate})
+    data=r.json
+    t=data["data"]["languages"]
+    return t
+
+@mcp.tool()
+def everything(slackid):
+    '''tell all the public info of the user's hackatime'''
+    r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats")
+    data=r.json
+    t=data["data"]["languages"]
+    return t
+
+@mcp.tool()
+def everythingcustom(slackid, fromdate, onedate):
+    '''tell all the public info of the user's hackatime'''
+    r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats", params={"start_date": fromdate, "end_date": onedate})
+    data=r.json
+    t=data["data"]["languages"]
+    return t
+
 
 
 # I just figured out that the end date is exclusive so the today tool should have Tomorrow's date as end date

@@ -14,7 +14,7 @@ from datetime import date,timedelta
 def today(slackid):
     todaydate = date.today()
     onedate = todaydate + timedelta(days=1)
-    '''returns today's total tracked time'''
+    '''tells Today's total time'''
     try:
         r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats", params={"start_date": todaydate, "end_date": onedate})
     except httpx.TimeoutException:
@@ -26,7 +26,16 @@ def today(slackid):
     else:
         data=r.json()
         t=data["data"]["total_seconds"]
-        return str(t)
+        minutes=t/60
+        if minutes >= 60:
+             hourwithdecimal = minutes/60
+             hourr=int(hourwithdecimal)
+             hourminute = hourwithdecimal - hourr
+             mins = int(hourminute*60)
+             hour = f"{hourr} Hour {mins} Minutes"
+             return hour
+        else:
+            return str(int(minutes))
 
 @mcp.tool()
 
@@ -54,7 +63,7 @@ def totaltimefromdate(fromdate,slackid):
              hour = f"{hourr} Hour {mins} Minutes"
              return hour
         else:
-            return int(minutes)
+            return str(int(minutes))
 @mcp.tool()
 def aretheybanned(slackid):
     '''tells if that user is banned'''

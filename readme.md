@@ -32,8 +32,9 @@
 In the future, I might be willing to make more MCP servers to make my daily workflows easier using agents :D
 
 
-## Screenshot
+## Tools
 ![screenshot](assets/mcp.svg)
+The above image shows different tools which an AI agents can call ^^
 
 ## Tech Stack
 - Python

@@ -10,12 +10,12 @@
 
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v1.0.0-orange?style=for-the-badge&amp;labelColor=222222" alt="Version">
+
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge&amp;labelColor=222222" alt="License">
-  <img src="https://img.shields.io/badge/Open%20Source-Yes-blue?style=for-the-badge&amp;labelColor=222222" alt="Open Source">
+  <img src="https://img.shields.io/badge/Open-Source-blue?style=for-the-badge&amp;labelColor=222222" alt="Open Source">
   <img src="https://img.shields.io/badge/Built%20With-Python-3776AB?style=for-the-badge&amp;labelColor=222222" alt="Built With Python">
   <img src="https://img.shields.io/badge/MCP-Server-8A2BE2?style=for-the-badge&amp;labelColor=222222" alt="MCP Server">
-  <img src="https://img.shields.io/badge/Powered%20By-Hackatime-ec3750?style=for-the-badge&amp;labelColor=222222" alt="Powered by Hackatime">
+  <img src="https://img.shields.io/badge/Based%20on-Hackatime-ec3750?style=for-the-badge&amp;labelColor=222222" alt="Used Hackatime">
   <img src="https://img.shields.io/badge/Made%20with-❤-red?style=for-the-badge&amp;labelColor=222222" alt="Made with Love">
 </p>
 
@@ -26,8 +26,25 @@
 > - I learned how to start a MCP server.
 > - How a client MCP server gets to know about all the tools that a MCP server has
 > - I learned how to use MCP inspector tools while developing a MCP server.
-> - I as we are moving to agentic side of AI now. I future we might not need MCP server of a lot of things as these agents can use web really easily. But, this project is not useless. No agent can go inside your slack to get slack IDs so agents will still need it.
+> - I as we are moving to agentic side of AI now. I future we might not need MCP server of a lot of things as these agents can use web really easily.
 > - I used [MCP Inspector](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector) to build this MCP
+
+## Use It
+It's live at https://hackatime.aryan.my/mcp
+You can fetch all of the public Hackatime data from this.
+
+All you need is their Slack ID. Dates are in `YYYY-MM-DD` format.
+
+| Tool | What you pass | What you get back |
+| --- | --- | --- |
+| `today` | slackid | Total amount of time tracked today  |
+| `totaltimefromdate` | fromdate, slackid | Everything from that date up to today, start date included |
+| `aretheybanned` | slackid | It tells if the user is `banned` or `not banned`|
+| `languagealltime` | slackid | Gives the language breakdown of all the time ever logged |
+| `streak` | slackid | Returns the current streak |
+| `languagecustom` | slackid, fromdate, onedate | Language breakdown between two dates, start date is included and end is excluded |
+| `everything` | slackid | The whole public stats object |
+| `everythingcustom` | slackid, fromdate, onedate | The whole stats object for a date range |
 
 ## Future
 In the future, I might be willing to make more MCP servers to make my daily workflows easier using agents :D

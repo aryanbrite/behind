@@ -49,7 +49,7 @@ def aretheybanned(slackid):
 def languagealltime(slackid):
     '''tells your total language stats'''
     r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats")
-    data=r.json
+    data=r.json()
     t=data["data"]["languages"]
     return t
 
@@ -57,7 +57,7 @@ def languagealltime(slackid):
 def streak(slackid):
     '''tells the streak of user'''
     r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats")
-    data=r.json
+    data=r.json()
     t=data["streak"]
     return t
 
@@ -65,7 +65,7 @@ def streak(slackid):
 def languagecustom(slackid, fromdate, onedate):
     '''tells your total language stats on custom data. the end date is exclusive and start date is inclusive'''
     r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats", params={"start_date": fromdate, "end_date": onedate})
-    data=r.json
+    data=r.json()
     t=data["data"]["languages"]
     return t
 
@@ -73,7 +73,7 @@ def languagecustom(slackid, fromdate, onedate):
 def everything(slackid):
     '''tell all the public info of the user's hackatime'''
     r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats")
-    data=r.json
+    data=r.json()
     t=data["data"]["languages"]
     return t
 
@@ -81,7 +81,7 @@ def everything(slackid):
 def everythingcustom(slackid, fromdate, onedate):
     '''tell all the public info of the user's hackatime'''
     r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats", params={"start_date": fromdate, "end_date": onedate})
-    data=r.json
+    data=r.json()
     t=data["data"]["languages"]
     return t
 

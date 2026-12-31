@@ -21,7 +21,7 @@
 
 > [!IMPORTANT]
 > **AI Usage:** I used [Jane Street socratic tutor](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md) skill to understand how MCP works and how the endpoints of Hackatime actually works
-> [!NOTE]
+>
 > ### Things I learned
 > - I learned how to start a MCP server.
 > - How a client MCP server gets to know about all the tools that a MCP server has

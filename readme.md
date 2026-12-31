@@ -27,14 +27,17 @@
 > - How a client MCP server gets to know about all the tools that a MCP server has
 > - I learned how to use MCP inspector tools while developing a MCP server.
 > - I as we are moving to agentic side of AI now. I future we might not need MCP server of a lot of things as these agents can use web really easily. But, this project is not useless. No agent can go inside your slack to get slack IDs so agents will still need it.
+> - I used [MCP Inspector](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector) to build this MCP
 
 ## Future
 In the future, I might be willing to make more MCP servers to make my daily workflows easier using agents :D
 
 
-## Tools
-![screenshot](assets/mcp.svg)
-The above image shows different tools which an AI agents can call ^^
+## Need Help ?
+- read ["How the Model Context Protocol works by Thomas Gauvin"](https://thomasgauvin.com/writing/learning-how-mcp-works-by-reading-logs-and-building-mcp-interceptor/)
+- dont know how to connect a MCP server ? [read docs by mcp.tc](https://mcp.tc/docs/connect)
+
+
 
 ## Tech Stack
 - Python

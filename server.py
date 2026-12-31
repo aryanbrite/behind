@@ -147,7 +147,7 @@ def everythingcustom(slackid, fromdate, onedate):
             return f"hackatime error. code:{r.status_code}"
     else:
         data=r.json()
-        t=data["data"]["languages"]
+        t=data["data"]
         return t
 
 

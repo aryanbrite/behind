@@ -46,7 +46,15 @@ def totaltimefromdate(fromdate,slackid):
         data=r.json()
         t=data["data"]["total_seconds"]
         minutes=t/60
-        return str(minutes)
+        if minutes >= 60:
+             hourwithdecimal = minutes/60
+             hourr=int(hourwithdecimal)
+             hourminute = hourwithdecimal - hourr
+             mins = int(hourminute*60)
+             hour = f"{hourr} Hour {mins} Minutes"
+             return hour
+        else:
+            return int(minutes)
 @mcp.tool()
 def aretheybanned(slackid):
     '''tells if that user is banned'''
@@ -131,7 +139,7 @@ def everything(slackid):
         return f"hackatime error. code:{r.status_code}"
     else:
         data=r.json()
-        t=data["data"]["languages"]
+        t=data["data"]
         return t
 
 @mcp.tool()

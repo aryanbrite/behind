@@ -58,7 +58,7 @@ def streak(slackid):
     '''tells the streak of user'''
     r = get(f"https://hackatime.hackclub.com/api/v1/users/{slackid}/stats")
     data=r.json()
-    t=data["streak"]
+    t=data["data"]["streak"]
     return t
 
 @mcp.tool()
@@ -91,4 +91,4 @@ def everythingcustom(slackid, fromdate, onedate):
 
 
 
-mcp.run()
+mcp.run(transport="streamable-http")
